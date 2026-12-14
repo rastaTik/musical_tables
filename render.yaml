@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: musical-tables-private-beta
+    runtime: python
+    plan: starter
+    numInstances: 1
+    autoDeployTrigger: "off"
+    buildCommand: python -m pip install -r requirements-beta.txt
+    startCommand: python -m customer_beta serve
+    healthCheckPath: /healthz
+    disk:
+      name: customer-beta-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: APP_ENV
+        value: customer-beta
+      - key: CUSTOMER_BETA_APPROVED
+        sync: false
+      - key: CUSTOMER_BETA_DISK
+        value: /var/data
+      - key: SQLITE_PATH
+        value: /var/data/customer-beta.sqlite3
+      - key: PUBLIC_URL
+        sync: false
+      - key: CUSTOMER_BETA_SESSION_KEY
+        sync: false
+      - key: CUSTOMER_BETA_INVITE_DIGESTS
+        sync: false
+      - key: CUSTOMER_BETA_EXTERNAL_MAIL
+        value: "0"

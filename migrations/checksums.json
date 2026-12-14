@@ -1,0 +1,23 @@
+{
+  "canonical": {
+    "001_initial.sql": "9dde0b656c34e41860be08360705053269f0ba1873fdfdf06a915c6f55820f98",
+    "002_board_catalog.sql": "db85a70714e4a8b6b13f6a9b9addb6e625483134bb5190cb73d89cf5d12fef48",
+    "003_seasonal_promotions.sql": "85bc1ad45b8dfda350ad92e7e82692de586bfc24c33a186100123f4f4498e23d",
+    "004_admin_auth.sql": "728fd986e78cc5c2e7af4d0df909f0d5ff84727e53157daf939052b1e8790f55",
+    "005_booking_retries.sql": "c015169299bce13d741e338405945d4c9549878b1a0968490c3f6447ab09a79e",
+    "006_booking_calendar.sql": "ff8fb99b2a4ce7914b6c40a92ee5e05c55c4729c67a5fc5bc82e051058ce2e7e",
+    "007_payment_reconciliation.sql": "293c1af61f9c0838a7d8a43bcab2428aecd909164f917b27f51c23f9d89c819d",
+    "008_invoices.sql": "a7a2d419661a5dac2c82178aea5765fc4c810b44f8264e612b735493940ccacb",
+    "009_customer_notifications.sql": "115ec119c160a2ccad8aaf8bf376b8b5e2779a14892cc478be0264bc3b0008fe",
+    "010_customer_portal.sql": "ce222e1eeb17f904565831c162a1ed58eaf78deb474d081f91e98db6cac461b5",
+    "011_business_management.sql": "23901521c406e107d3fa98db5ef1242f68290d3a652561f81727e11e249c5317",
+    "012_notification_delivery_scope.sql": "7988ecae1737093da5ed8c496b5a15c37f5882d0df8500daa730d471ee5f0cb9",
+    "portable/013_restricted_local_smtp.sql": "53836ac85e7da483de2962de0bde7309ad46e334f6d612e24ca74cc464216196",
+    "014_checkout_attempts.sql": "01f6495d0442c64075a5c18e38b34b419955b14dcd1f033d65f957c8e777d052",
+    "015_administrator_security.sql": "11fe3ad5c7d97169ba218d139e5823849ce46c31061426423202b43420507c98",
+    "016_observability_indexes.sql": "e07c936be854429b5802c26f745f4bd73838c6afa424b18f3c1dfeeb1c194298"
+  },
+  "local_alternates": {
+    "013_restricted_local_smtp.sql": "6e68bc8dc8c6ce60246fe79c6b5ab4c6d7b7cf0cc081adad101a705093f6f4ad"
+  }
+}

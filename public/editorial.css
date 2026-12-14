@@ -1,0 +1,150 @@
+/* Public editorial surfaces. Checkout and operator styles stay in their existing sheets. */
+#page:is([data-editorial="home"], [data-editorial="shop"], [data-editorial="catering"], [data-editorial="classes"]) {
+  --editorial-forest: #19332c;
+  --editorial-paper: #faf6ed;
+  --editorial-brass: #dfbc78;
+  --editorial-line: #ddcfb8;
+  --editorial-serif: "Playfair Display", Georgia, serif;
+  background: var(--editorial-paper);
+}
+#page:is([data-editorial="home"], [data-editorial="shop"], [data-editorial="catering"], [data-editorial="classes"]) :is(h1, h2, h3):not(:lang(hy)) {
+  font-family: var(--editorial-serif);
+  font-weight: 500;
+}
+body:has(#page:is([data-editorial="home"], [data-editorial="shop"], [data-editorial="catering"], [data-editorial="classes"])) > .site-header {
+  background: #faf6ed;
+  border-bottom: 1px solid #ddcfb8;
+}
+#page:is([data-editorial="home"], [data-editorial="shop"], [data-editorial="catering"], [data-editorial="classes"]) .button {
+  border-radius: 2px;
+  min-height: 2.85rem;
+  padding-inline: clamp(.9rem, 2vw, 1.6rem);
+  letter-spacing: .035em;
+}
+#page .hero-slider {
+  min-height: 0;
+  background: var(--editorial-forest);
+}
+#page .hero-layer {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items: stretch;
+}
+#page .hero-layer::before { content: none; }
+#page .hero-layer picture {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  min-height: clamp(29rem, 44vw, 43rem);
+}
+#page .hero-layer picture img { position: absolute; inset: 0; }
+#page .hero-promotion-copy {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: center;
+  max-width: none;
+  padding: clamp(2rem, 6vw, 6rem) clamp(1.4rem, 5vw, 5rem);
+}
+#page .hero-slider.has-controls .hero-promotion-copy { padding-bottom: clamp(5rem, 7vw, 7rem); }
+#page .hero-promotion-copy .eyebrow { color: #f2cf8b; }
+#page .hero-promotion-copy h1 {
+  font-size: clamp(2.75rem, 5.25vw, 6rem);
+  letter-spacing: -.055em;
+  line-height: .98;
+}
+#page .hero-promotion-copy h1:lang(hy) { font-size: clamp(2rem, 4.2vw, 5rem); line-height: 1.12; }
+#page .hero-promotion-copy .promotion-description { max-width: 25rem; font-size: clamp(1rem, 1.35vw, 1.22rem); color: #f3ead9; }
+#page .hero-promotion-copy .promotion-price { margin-block: 1.2rem; font-family: var(--editorial-serif); font-size: clamp(1.4rem, 2.2vw, 2.15rem); color: #f2cf8b; }
+#page .promotion-price span { margin-inline-end: .35rem; font: 600 .82rem/1.4 "Noto Sans Armenian", Arial, sans-serif; }
+#page .hero-promotion-copy .promotion-deadline { font-size: .76rem; margin-bottom: 0; }
+#page .hero-controls { border-color: #d5ad6459; border-radius: 2px; background: #18312a; }
+
+.home-divisions {
+  padding-block: clamp(3rem, 7vw, 7rem);
+}
+.home-divisions > h2, .home-featured > h2 {
+  font-size: clamp(2.25rem, 4.4vw, 4.4rem);
+  font-weight: 500;
+  margin-bottom: clamp(1.7rem, 4vw, 3.3rem);
+}
+.division-card {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--editorial-line);
+}
+.division-photo { aspect-ratio: 6 / 5; }
+.division-copy { padding: clamp(1.15rem, 2.55vw, 2.2rem) .1rem 1.65rem; }
+.division-copy h3 { font-size: clamp(1.8rem, 3vw, 3.15rem); }
+.division-copy p { max-width: 32ch; }
+.division-copy .button { border-color: #5e705f; background: transparent; }
+.division-copy .button:hover { background: var(--editorial-forest); color: var(--white); }
+
+.home-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  gap: clamp(1.5rem, 7vw, 7rem);
+  align-items: center;
+  background: #efe7d7;
+  text-align: start;
+}
+.home-story img { aspect-ratio: 3 / 2; }
+.home-story p { margin: 1rem 0; }
+.home-booking { background: var(--editorial-forest); }
+
+#page .shop-intro {
+  min-height: clamp(26rem, 51vw, 48rem);
+  grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr);
+  background: #efe7d7;
+  color: var(--editorial-forest);
+}
+.shop-copy { position: relative; }
+.shop-copy::before {
+  content: "";
+  display: block;
+  width: 3.2rem;
+  border-top: 1px solid #856031;
+  margin-bottom: 1.6rem;
+}
+#page .shop-copy .eyebrow { color: #734f26; }
+#page .shop-copy h1 { font-size: clamp(2.5rem, 5.9vw, 6rem); line-height: 1; }
+#page .shop-copy .button { background: var(--editorial-forest); color: white; }
+#page .shop-copy .button:focus { outline-color: #8a5a24; }
+#page .shop-photo { background: var(--editorial-forest); padding: clamp(1rem, 3vw, 3rem); }
+#page .shop-photo img { max-height: 40rem; min-height: 0; aspect-ratio: 5 / 4; }
+
+[data-editorial="catering"] > .page-title,
+[data-editorial="catering"] .catering-feature,
+[data-editorial="catering"] .seasonal-feature {
+  background: var(--editorial-forest);
+  color: var(--white);
+}
+[data-editorial="catering"] > .page-title { padding-block: clamp(2.25rem, 5vw, 5rem); }
+[data-editorial="catering"] > .page-title > p:not(.eyebrow) { color: #f3ead9; }
+[data-editorial="catering"] :is(.page-title, .catering-feature, .seasonal-feature) .eyebrow { color: #f2cf8b; }
+[data-editorial="catering"] :is(.catering-feature, .seasonal-feature) .button.primary { background: #e9c98b; color: var(--editorial-forest); }
+[data-editorial="catering"] .catering-feature img { max-height: 36rem; }
+[data-editorial="catering"] .seasonal-feature > img { object-fit: cover; }
+[data-editorial="catering"] :is(.catering-overview, .campaign-list) { gap: clamp(1.4rem, 3vw, 3rem); }
+[data-editorial="catering"] :is(.catering-overview, .campaign-list, .board-grid, .campaign-products) .card {
+  border-color: var(--editorial-line);
+}
+[data-editorial="catering"] .catering-overview .card img { aspect-ratio: 1.75; max-height: 26rem; }
+[data-editorial="catering"] .catering-overview .card > div { padding: clamp(1.25rem, 3vw, 2.4rem); }
+[data-editorial="catering"] .catering-overview .card h3 { font-size: clamp(1.5rem, 3vw, 2.6rem); }
+
+[data-editorial="classes"] > .page-title { background: #eee5d2; border-color: var(--editorial-line); }
+[data-editorial="classes"] :is(.city-grid, .single-card) .card { border-color: var(--editorial-line); }
+[data-editorial="classes"] :is(.city-grid, .single-card) .card > div { padding: clamp(1.2rem, 3vw, 2rem); }
+[data-editorial="classes"] :is(.city-grid, .single-card) img[src="/placeholder.png"] { max-height: 12rem; background: #eee5d2; }
+
+@media (max-width: 700px) {
+  #page .hero-layer, #page .shop-intro, .home-story { grid-template-columns: minmax(0, 1fr); }
+  #page .hero-layer picture { grid-column: 1; grid-row: 1; min-height: clamp(15rem, 72vw, 23rem); }
+  #page .hero-promotion-copy { grid-row: 2; }
+  #page .hero-promotion-copy h1 { font-size: clamp(2.5rem, 10vw, 4rem); }
+  #page .hero-promotion-copy h1:lang(hy) { font-size: clamp(2rem, 8vw, 3.5rem); }
+  .division-photo { aspect-ratio: 5 / 4; }
+  .home-divisions .division-grid { gap: 2rem; }
+  #page .shop-photo img { max-height: 24rem; }
+}

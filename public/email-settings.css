@@ -1,0 +1,14 @@
+.email-settings { max-width: 42rem; }
+.email-settings-card { max-width: 42rem; background: #fff; border: 1px solid #d8ded3; border-radius: 12px; padding: clamp(1rem, 3vw, 1.85rem); color: #20392f; }
+.email-settings-card dl { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); gap: .65rem 1rem; margin: 1.15rem 0; }
+.email-settings-card dt { font-weight: 600; }
+.email-settings-card dd { margin: 0; overflow-wrap: anywhere; }
+.email-settings-card fieldset { border: 1px solid #d8ded3; border-radius: 8px; padding: .7rem 1rem; }
+.email-settings-card .actions { margin-top: 1rem; }
+.email-settings-card input { accent-color: #285c44; }
+.email-settings-card [role=switch] { appearance: none; width: 2.5rem; height: 1.4rem; border-radius: 2rem; vertical-align: middle; background: #bfcbc2; position: relative; margin: 0 .4rem 0 0; }
+.email-settings-card [role=switch]:checked { background: #285c44; }
+.email-settings-card [role=switch]:focus-visible { outline: 2px solid #285c44; outline-offset: 3px; }
+.email-settings-card [role=switch]::after { content: ""; position: absolute; inset: .2rem auto auto .2rem; height: 1rem; width: 1rem; border-radius: 50%; background: white; }
+.email-settings-card [role=switch]:checked::after { left: 1.3rem; }
+@media(max-width:520px) { .email-settings-card dl { grid-template-columns: 1fr; gap: .3rem; } .email-settings-card dd { margin-bottom: .4rem; } }
