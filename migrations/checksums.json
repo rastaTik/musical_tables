@@ -18,6 +18,6 @@
     "016_observability_indexes.sql": "e07c936be854429b5802c26f745f4bd73838c6afa424b18f3c1dfeeb1c194298"
   },
   "local_alternates": {
-    "013_restricted_local_smtp.sql": "6e68bc8dc8c6ce60246fe79c6b5ab4c6d7b7cf0cc081adad101a705093f6f4ad"
+    "013_restricted_local_smtp.sql": "53836ac85e7da483de2962de0bde7309ad46e334f6d612e24ca74cc464216196"
   }
 }

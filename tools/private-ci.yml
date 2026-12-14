@@ -1,0 +1,23 @@
+# Future private GitHub Actions file. Install on an approved, disposable runner.
+name: Project 2 engineering verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == true
+    runs-on: [self-hosted, macOS, ARM64, musical-tables-ci]
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Run the local gate
+        env:
+          CI_PYTHON: ${{ vars.MT_CI_PYTHON }}
+          CI_PG_BIN: ${{ vars.MT_CI_PG_BIN }}
+        run: |
+          test -n "$CI_PYTHON" && test -n "$CI_PG_BIN"
+          "$CI_PYTHON" tools/verify.py --pg-bin "$CI_PG_BIN"

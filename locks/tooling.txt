@@ -1,0 +1,3 @@
+# CPython 3.14. Wheel-only installs. Use --require-hashes --only-binary=:all:.
+pip==26.3 \
+    --hash=sha256:f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13
