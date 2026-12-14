@@ -1,0 +1,8 @@
+.business-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem;margin:1.25rem 0}
+.business-metrics>div{padding:1rem;background:var(--white,#fffdf7);border:1px solid var(--line,#dad4c5);border-radius:.5rem}
+.business-metrics dt{color:var(--muted,#59645b);font-size:.9rem}
+.business-metrics dd{font-size:1.4rem;font-weight:700;margin:.25rem 0 0;color:var(--dark,#172c24);font-variant-numeric:tabular-nums}
+.business-section{margin:1.5rem 0}
+.business-section h2{margin-bottom:.65rem}
+.business-meter{min-width:7rem}
+.business-meter meter{display:block;width:100%;height:.65rem;accent-color:var(--green,#304b3e)}

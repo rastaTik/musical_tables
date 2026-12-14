@@ -1,0 +1,15 @@
+.admin-month { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:.3rem; }
+.cal-day { padding:.45rem; border:1px solid currentColor; border-radius:.35rem; overflow-wrap:anywhere; }
+.cal-day small,.cal-day label { display:block; font-size:.76rem; margin:.15rem 0; }
+.cal-day a[aria-current] { font-weight:800; text-decoration:underline; }
+.calendar-legend { list-style:none; padding:0; display:flex; gap:.4rem; flex-wrap:wrap; }
+.calendar-legend li { padding:.25rem .5rem; border-radius:.25rem; }
+.cal-available { background:#e5f3e8; color:#215638; }
+.cal-partial { background:#fff1cb; color:#704b0a; }
+.cal-full { background:#fae2e2; color:#8a2c2c; }
+.cal-closed { background:#ebebed; color:#424249; }
+.date-management { margin-block:2rem; }
+.date-management .actions { margin-block:1rem; }
+@media (max-width:700px) {
+  .admin-month { overflow-x:auto; grid-template-columns:repeat(7,minmax(6.5rem,1fr)); }
+}

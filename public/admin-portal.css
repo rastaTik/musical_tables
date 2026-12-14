@@ -1,0 +1,52 @@
+.admin-auth-page {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: clamp(1rem, 5vw, 3rem);
+  background: var(--paper);
+}
+.admin-card {
+  width: min(100%, 30rem);
+  padding: clamp(1.25rem, 5vw, 2.8rem);
+  border: 1px solid var(--line);
+  background: var(--white);
+  box-shadow: 0 18px 50px #192c2212;
+}
+.admin-card header { margin: 1.25rem 0 1.5rem; }
+.admin-card .brand { color: var(--green); }
+.admin-card .eyebrow { margin: .85rem 0 .5rem; }
+.admin-card h1 { font-size: clamp(1.8rem, 6vw, 2.55rem); margin: .2rem 0 .55rem; }
+.admin-card header > p:last-child { color: var(--muted); }
+.admin-languages { display: flex; gap: .75rem; width: auto; font-size: .82rem; }
+.admin-languages a { color: var(--green); }
+.admin-auth-page .admin-languages { justify-content: flex-end; }
+.admin-card input, .admin-account-form input, .admin-account-form select { min-height: 2.8rem; }
+.admin-card form > label, .admin-account-form > label { margin-top: .9rem; }
+.admin-password { display: flex; align-items: stretch; gap: .45rem; }
+.admin-password input { min-width: 0; }
+.admin-password button {
+  margin-top: .25rem;
+  min-width: 3.5rem;
+  padding: 0 .45rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--green);
+  font-size: .82rem;
+}
+.admin-login-options { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem; margin: 1.05rem 0; font-size: .85rem; }
+.admin-check { display: inline-flex; align-items: center; gap: .45rem; }
+.admin-check input { min-height: auto; accent-color: var(--green); }
+.admin-login-options a, .admin-back { color: var(--green); text-decoration: underline; text-underline-offset: .2em; }
+.admin-submit { width: 100%; margin-top: .8rem; }
+.admin-back { display: block; margin-top: 1rem; font-size: .89rem; }
+.admin-message { margin: .75rem 0; padding: .65rem .85rem; border-inline-start: 2px solid var(--green); background: var(--paper); }
+.admin-message.error { border-color: #9b441e; color: #8b351c; }
+.admin-hint { margin-top: .55rem; color: var(--muted); font-size: .83rem; }
+.admin-header { display: grid; gap: .9rem; padding: 1rem var(--edge); border-bottom: 1px solid var(--line); }
+.admin-toolbar { display: flex; flex-wrap: wrap; gap: .65rem 1rem; align-items: center; color: var(--muted); font-size: .85rem; }
+.admin-toolbar span { overflow-wrap: anywhere; }
+.admin-nav { width: auto; display: flex; gap: .65rem 1.3rem; flex-wrap: wrap; justify-content: flex-start; color: var(--green); }
+.admin-main h1 { margin-bottom: 1rem; }
+.admin-main .admin-account-form { max-width: 32rem; }
+.admin-accounts { padding-inline-start: 1rem; overflow-wrap: anywhere; }
+.admin-accounts li { margin-bottom: .75rem; }

@@ -1,0 +1,90 @@
+[
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.29.24.png",
+    "derivative": "public/hero.jpg",
+    "assignment": "hero",
+    "description": "Outdoor catering display",
+    "ownerReview": true,
+    "smallDerivative": "public/hero-small.jpg"
+  },
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.23.55.png",
+    "derivative": "public/table.jpg",
+    "assignment": "table",
+    "homepageUse": "Catering division",
+    "description": "Long table with catering dishes",
+    "ownerReview": true,
+    "smallDerivative": "public/table-small.jpg"
+  },
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.26.35.png",
+    "derivative": "public/cheese.jpg",
+    "assignment": "cheese",
+    "description": "Grazing board with cheese and fruit",
+    "ownerReview": true,
+    "smallDerivative": "public/cheese-small.jpg"
+  },
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.31.20.png",
+    "derivative": "public/fruit.jpg",
+    "assignment": "fruit",
+    "homepageUse": "Shop division and Shop Coming Soon editorial image",
+    "description": "Assorted fruit platter",
+    "ownerReview": true,
+    "smallDerivative": "public/fruit-small.jpg"
+  },
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.21.16.png",
+    "derivative": "public/gallery-grazing.jpg",
+    "assignment": "gallery-grazing",
+    "homepageUse": "Classes division editorial image",
+    "description": "Grazing table with fruit and cheese",
+    "ownerReview": true,
+    "smallDerivative": "public/gallery-grazing-small.jpg"
+  },
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.32.22.png",
+    "derivative": "public/gallery-display.jpg",
+    "assignment": "gallery-display",
+    "description": "Catering display with flowers and platters",
+    "ownerReview": true,
+    "smallDerivative": "public/gallery-display-small.jpg"
+  },
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.28.50.png",
+    "derivative": "public/gallery-outdoors.jpg",
+    "assignment": "gallery-outdoors",
+    "description": "Outdoor grazing board",
+    "ownerReview": true,
+    "smallDerivative": "public/gallery-outdoors-small.jpg"
+  },
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.29.59.png",
+    "derivative": "public/fish-reference.jpg",
+    "assignment": "fish (temporary illustrative photo)",
+    "description": "Catering display with salmon appetizers. The smoked fish board uses this image until its own photograph is available.",
+    "ownerReview": false
+  },
+  {
+    "original": "../Musical-Tables/sushi.jpg",
+    "derivative": "public/sushi-reference.jpg",
+    "assignment": "sushi (temporary illustrative photo)",
+    "description": "Sushi rolls from the earlier site prototype. The source and product match are unverified.",
+    "ownerReview": false
+  },
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.32.22.png",
+    "derivative": "public/new-year-table.jpg",
+    "smallDerivative": "public/new-year-table-mobile.jpg",
+    "assignment": "Synthetic New Year collection hero and campaign image",
+    "description": "A decorated Musical Tables catering display. The dedicated crops illustrate the demonstration campaign.",
+    "ownerReview": true
+  },
+  {
+    "original": "Photoes/Снимок экрана — 2026-11-24 в 22.26.35.png",
+    "derivative": "public/boards-editorial.jpg",
+    "assignment": "Catering overview, Signature Boards",
+    "description": "Editorial grazing board crop from the existing Musical Tables photo.",
+    "ownerReview": true
+  }
+]

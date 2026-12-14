@@ -1,0 +1,316 @@
+{
+  "delivery_fee": 0,
+  "tax_bps": 0,
+  "categories": [
+    {
+      "id": "cheese",
+      "name": {
+        "hy": "Պանրի տախտակ",
+        "en": "Cheese Board",
+        "ru": "Сырная доска"
+      }
+    },
+    {
+      "id": "fruit",
+      "name": {
+        "hy": "Մրգերի տախտակ",
+        "en": "Fruit Board",
+        "ru": "Фруктовая доска"
+      }
+    },
+    {
+      "id": "fish",
+      "name": {
+        "hy": "Ապխտած ձկան տախտակ",
+        "en": "Smoked Fish Board",
+        "ru": "Доска с копчёной рыбой"
+      }
+    },
+    {
+      "id": "sushi",
+      "name": {
+        "hy": "Սուշիի տախտակ",
+        "en": "Sushi Board",
+        "ru": "Доска с суши"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "cheese",
+      "category": "cheese",
+      "name": {
+        "hy": "Պանրի տախտակ",
+        "en": "Cheese Board",
+        "ru": "Сырная доска"
+      },
+      "photos": [
+        "cheese.jpg"
+      ],
+      "summary": {
+        "hy": "Պանրի տեսականի՝ մրգերով և ընկույզով։",
+        "en": "Assorted cheeses with fruit and nuts.",
+        "ru": "Ассорти сыров с фруктами и орехами."
+      },
+      "description": {
+        "hy": "Պանրի, մրգերի և ընկույզի տեսականի՝ մեկ ընդհանուր տախտակի վրա մատուցելու համար։",
+        "en": "A selection of cheeses, fruit and nuts arranged on one board for sharing.",
+        "ru": "Сыры, фрукты и орехи на одной доске для общей подачи."
+      },
+      "ingredients": {
+        "hy": "",
+        "en": "",
+        "ru": ""
+      },
+      "allergens": {
+        "hy": "",
+        "en": "",
+        "ru": ""
+      },
+      "visible": true,
+      "available": true,
+      "variants": [
+        {
+          "id": "small",
+          "name": {
+            "hy": "Փոքր",
+            "en": "Small",
+            "ru": "Малый"
+          },
+          "price": 6500,
+          "serves": 4,
+          "available": true
+        },
+        {
+          "id": "medium",
+          "name": {
+            "hy": "Միջին",
+            "en": "Medium",
+            "ru": "Средний"
+          },
+          "price": 9500,
+          "serves": 8,
+          "available": true
+        },
+        {
+          "id": "large",
+          "name": {
+            "hy": "Մեծ",
+            "en": "Large",
+            "ru": "Большой"
+          },
+          "price": 13500,
+          "serves": 12,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "fruit",
+      "category": "fruit",
+      "name": {
+        "hy": "Մրգերի տախտակ",
+        "en": "Fruit Board",
+        "ru": "Фруктовая доска"
+      },
+      "photos": [
+        "fruit.jpg"
+      ],
+      "summary": {
+        "hy": "Սեզոնային թարմ մրգերի տեսականի։",
+        "en": "A selection of fresh seasonal fruit.",
+        "ru": "Ассорти свежих сезонных фруктов."
+      },
+      "description": {
+        "hy": "Սեզոնային մրգերով ընդհանուր տախտակ՝ սեղանի շուրջ կիսելու համար։",
+        "en": "Seasonal fruit arranged on a board for sharing at the table.",
+        "ru": "Сезонные фрукты на доске для общей подачи."
+      },
+      "ingredients": {
+        "hy": "",
+        "en": "",
+        "ru": ""
+      },
+      "allergens": {
+        "hy": "",
+        "en": "",
+        "ru": ""
+      },
+      "visible": true,
+      "available": true,
+      "variants": [
+        {
+          "id": "small",
+          "name": {
+            "hy": "Փոքր",
+            "en": "Small",
+            "ru": "Малый"
+          },
+          "price": 4500,
+          "serves": 4,
+          "available": true
+        },
+        {
+          "id": "medium",
+          "name": {
+            "hy": "Միջին",
+            "en": "Medium",
+            "ru": "Средний"
+          },
+          "price": 7000,
+          "serves": 8,
+          "available": true
+        },
+        {
+          "id": "large",
+          "name": {
+            "hy": "Մեծ",
+            "en": "Large",
+            "ru": "Большой"
+          },
+          "price": 10000,
+          "serves": 12,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "category": "fish",
+      "name": {
+        "hy": "Ապխտած ձկան տախտակ",
+        "en": "Smoked Fish Board",
+        "ru": "Доска с копчёной рыбой"
+      },
+      "photos": [
+        "fish-reference.jpg"
+      ],
+      "summary": {
+        "hy": "Ապխտած ձկան տեսականի՝ թթու վարունգով ու կանաչիով։",
+        "en": "Assorted smoked fish with pickles and herbs.",
+        "ru": "Ассорти копчёной рыбы с соленьями и зеленью."
+      },
+      "description": {
+        "hy": "Ապխտած ձուկ, թթու վարունգ և կանաչի՝ մեկ ընդհանուր տախտակի վրա։",
+        "en": "Smoked fish, pickles and herbs arranged on a single board for sharing.",
+        "ru": "Копчёная рыба, соленья и зелень на одной доске для общей подачи."
+      },
+      "ingredients": {
+        "hy": "",
+        "en": "",
+        "ru": ""
+      },
+      "allergens": {
+        "hy": "",
+        "en": "",
+        "ru": ""
+      },
+      "visible": true,
+      "available": true,
+      "variants": [
+        {
+          "id": "small",
+          "name": {
+            "hy": "Փոքր",
+            "en": "Small",
+            "ru": "Малый"
+          },
+          "price": 8500,
+          "serves": 4,
+          "available": true
+        },
+        {
+          "id": "medium",
+          "name": {
+            "hy": "Միջին",
+            "en": "Medium",
+            "ru": "Средний"
+          },
+          "price": 12000,
+          "serves": 8,
+          "available": true
+        },
+        {
+          "id": "large",
+          "name": {
+            "hy": "Մեծ",
+            "en": "Large",
+            "ru": "Большой"
+          },
+          "price": 16000,
+          "serves": 12,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "sushi",
+      "category": "sushi",
+      "name": {
+        "hy": "Սուշիի տախտակ",
+        "en": "Sushi Board",
+        "ru": "Доска с суши"
+      },
+      "photos": [
+        "sushi-reference.jpg"
+      ],
+      "summary": {
+        "hy": "Սուշիի տեսականի՝ տարբեր ռոլերով։",
+        "en": "A sushi selection with assorted rolls.",
+        "ru": "Ассорти суши с разными роллами."
+      },
+      "description": {
+        "hy": "Տարբեր ռոլերի տեսականի՝ մեկ ընդհանուր տախտակի վրա մատուցելու համար։",
+        "en": "A selection of rolls arranged on one board for sharing.",
+        "ru": "Ассорти роллов на одной доске для общей подачи."
+      },
+      "ingredients": {
+        "hy": "",
+        "en": "",
+        "ru": ""
+      },
+      "allergens": {
+        "hy": "",
+        "en": "",
+        "ru": ""
+      },
+      "visible": true,
+      "available": true,
+      "variants": [
+        {
+          "id": "small",
+          "name": {
+            "hy": "Փոքր",
+            "en": "Small",
+            "ru": "Малый"
+          },
+          "price": 8000,
+          "serves": 4,
+          "available": true
+        },
+        {
+          "id": "medium",
+          "name": {
+            "hy": "Միջին",
+            "en": "Medium",
+            "ru": "Средний"
+          },
+          "price": 11500,
+          "serves": 8,
+          "available": true
+        },
+        {
+          "id": "large",
+          "name": {
+            "hy": "Մեծ",
+            "en": "Large",
+            "ru": "Большой"
+          },
+          "price": 15500,
+          "serves": 12,
+          "available": true
+        }
+      ]
+    }
+  ]
+}

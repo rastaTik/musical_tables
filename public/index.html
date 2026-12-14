@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Musical Tables. Քեյթրինգ Լոս Անջելեսում և խոհարարական դասեր Լոս Անջելեսում ու Երևանում։">
+<title>Musical Tables | Catering & Culinary Classes</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/editorial.css">
+<script src="/translations.js" defer></script>
+<script src="/boards-cart.js" defer></script>
+<script src="/boards-store.js" defer></script>
+<script src="/promotions.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Անցնել բովանդակությանը</a>
+<div class="location" id="homepage-announcement" hidden></div>
+<header class="site-header">
+<a class="brand" href="#home">Musical Tables<span>CATERING & CULINARY CLASSES</span></a>
+<nav aria-label="Հիմնական ընտրացանկ">
+<div class="catering-nav"><div class="catering-nav-heading"><a href="#catering">Քեթրինգ</a>
+<button type="button" class="catering-toggle" aria-expanded="false" aria-controls="catering-subnav" aria-label="Քեթրինգի ենթաբաժիններ"></button></div>
+<div id="catering-subnav" inert><ul>
+<li><a href="#build">Անհատական մենյու</a></li>
+<li><a href="#boards">Առանձին տախտակներ</a></li>
+<li><a href="#seasonal">Սեզոնային առաջարկներ</a></li>
+<li><a href="#weddings">Հարսանեկան քեթրինգ</a></li>
+</ul></div></div><a href="#classes">Դասընթացներ</a><a href="#shop">Խանութ</a><a href="#gallery">Պատկերասրահ</a>
+</nav>
+<div class="language-picker">
+<div id="language-links" aria-label="Կայքի լեզու"><button type="button" data-language="hy" lang="hy">Հայերեն</button><span aria-hidden="true"> | </span><button type="button" data-language="en" lang="en">English</button><span aria-hidden="true"> | </span><button type="button" data-language="ru" lang="ru">Русский</button></div>
+<span class="language-picker-face" aria-hidden="true">◎</span>
+<select id="site-language" aria-label="Կայքի լեզու">
+<option value="hy" lang="hy">Հայերեն</option><option value="en" lang="en">English</option><option value="ru" lang="ru">Русский</option>
+</select>
+</div>
+<a class="bag-link" id="board-bag" href="#cart" aria-label="Զամբյուղ" aria-haspopup="dialog">
+<svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l1 13H4L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg>
+<span id="board-count" aria-live="polite">0</span></a>
+</header>
+<main id="main" tabindex="-1"><aside id="checkout-recovery" class="notice" hidden></aside><div id="page"></div></main>
+<footer class="site-footer">
+<a class="brand" href="#home">Musical Tables<span>LOS ANGELES · YEREVAN</span></a>
+<nav aria-label="Հղումներ"><a href="#about">Մեր մասին</a><a href="#contact">Կապ</a><a href="#faq">Հարցեր</a><a href="#privacy">Գաղտնիություն</a><a href="#terms">Պայմաններ</a><a href="#cancellation-policy">Չեղարկում</a></nav>
+</footer>
+<template id="home">
+<section class="hero editorial-hero">
+<div class="hero-content">
+<p class="eyebrow">ՔԵՅԹՐԻՆԳ · ԼՈՍ ԱՆՋԵԼԵՍ</p>
+<h1>Հավաքվելու<br><em>արվեստը</em></h1>
+<p>Անհատական մենյուներ և ձևավորված սեղաններ՝ մտերիմ հավաքույթների ու մեծ տոնակատարությունների համար։</p>
+<div class="actions"><a class="button gold" href="#build">Կազմել մենյու</a><a class="button outline-light" href="#boards">Դիտել կատալոգը</a></div>
+</div>
+<img src="/hero.jpg" srcset="/hero-small.jpg 1x, /hero.jpg 2x" alt="Բացօթյա սեղան՝ մատուցման պատրաստ ուտեստներով" fetchpriority="high" width="900" height="1200">
+</section>
+<section class="section home-divisions" aria-labelledby="home-divisions-title">
+<h2 id="home-divisions-title">Բացահայտեք Musical Tables-ը</h2>
+<div class="division-grid" data-home-divisions></div>
+</section>
+<section class="section home-story" aria-labelledby="home-story-title">
+<img src="/gallery-outdoors.jpg" srcset="/gallery-outdoors-small.jpg 1x, /gallery-outdoors.jpg 2x" alt="" loading="lazy" decoding="async">
+<div><h2 id="home-story-title">Մեր մասին</h2>
+<p>Անհատական մենյուներ և ձևավորված սեղաններ՝ մտերիմ հավաքույթների ու մեծ տոնակատարությունների համար։</p>
+<a class="text-link" href="#about">Ծանոթանալ Musical Tables-ին</a></div>
+</section>
+<section class="section home-booking" aria-labelledby="home-booking-title">
+<h2 id="home-booking-title">Պլանավորեք ձեր միջոցառումը</h2>
+<a class="button gold" href="#build">Կազմել մենյու</a>
+</section>
+
+</template>
+<dialog id="board-drawer" aria-labelledby="board-drawer-title">
+<div class="dialog-head"><h2 id="board-drawer-title">Զամբյուղ</h2><button type="button" data-board-close aria-label="Փակել" autofocus>×</button></div>
+<p id="board-status" role="status" aria-live="polite"></p>
+<div class="board-drawer-content"></div>
+</dialog>
+<dialog id="booking" aria-labelledby="flow-title">
+<div class="dialog-head"><h2 id="flow-title"></h2><button id="close" type="button" aria-label="Փակել">×</button></div>
+<div class="dialog-locales"><button type="button" data-language="hy" lang="hy">Հայերեն</button><button type="button" data-language="en" lang="en">English</button><button type="button" data-language="ru" lang="ru">Русский</button></div>
+<div id="progress"></div>
+<form id="flow"><div id="fields"></div><div class="actions booking-actions"><div class="menu-summary" hidden><span>Ընդհանուր գումար</span><output aria-live="polite"></output></div><button class="button outline" type="button" id="back" hidden>Հետ</button><button class="button primary" id="next">Շարունակել</button></div></form>
+</dialog>
+</body>
+</html>

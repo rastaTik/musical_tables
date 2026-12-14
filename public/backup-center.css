@@ -1,0 +1,6 @@
+.backup-layout { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:1rem; }
+.backup-form { display:grid; gap:.65rem; margin:.55rem 0 .9rem; }
+.backup-form label { display:grid; gap:.22rem; font-size:.86rem; }
+.backup-form label.backup-check { display:flex; align-items:center; gap:.45rem; min-height:24px; }
+.backup-form :is(input:not([type="checkbox"]),select) { max-width:100%; padding:.45rem; border:1px solid #d3ddd4; border-radius:7px; }
+.backup-form button:disabled { opacity:.55; }

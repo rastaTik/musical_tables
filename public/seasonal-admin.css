@@ -1,0 +1,93 @@
+/* Scoped visual tools for Seasonal Offers. */
+.seasonal-dashboard, #seasonal-editor, .seasonal-success, .seasonal-templates {
+  --offer-forest: #203c32;
+  --offer-ivory: #f5f0e5;
+  --offer-surface: #fffdf7;
+  --offer-line: #ded5c4;
+  --offer-muted: #605f54;
+}
+.admin-main:has(.seasonal-dashboard, #seasonal-editor) { max-width: 98rem; margin-inline: auto; }
+.admin-main:has(.seasonal-dashboard, #seasonal-editor) > h1 { color: #203c32; margin-bottom: 1.1rem; }
+.seasonal-dashboard { position: relative; display: grid; gap: 1.15rem; }
+.seasonal-create { justify-self: start; }
+.seasonal-counts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .9rem; margin: 0; }
+.seasonal-counts > div { padding: 1rem 1.2rem; background: var(--offer-forest); color: #fffaf0; border: 1px solid var(--offer-forest); }
+.seasonal-counts dt { font-size: .87rem; }
+.seasonal-counts dd { font: 500 2rem/1.25 var(--serif); margin: .25rem 0 0; }
+.seasonal-filters { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: .85rem; align-items: end; }
+.seasonal-offer { display: grid; grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr); min-height: 10rem; background: var(--offer-surface); border: 1px solid var(--offer-line); }
+.seasonal-thumb { background: #eee6d6; min-height: 9rem; position: relative; overflow: hidden; }
+.seasonal-thumb img { position: absolute; inset: 0; height: 100%; }
+.seasonal-offer-body { display: grid; gap: .4rem; padding: clamp(1rem, 2vw, 1.6rem); }
+.seasonal-offer-body h2 { font-size: clamp(1.4rem, 2.5vw, 2.15rem); overflow-wrap: anywhere; }
+.seasonal-offer-body p { color: var(--offer-muted); font-size: .9rem; }
+.seasonal-badges, .seasonal-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; }
+.seasonal-badges span { background: #efe7d7; color: #4d422e; font-size: .77rem; font-weight: 700; padding: .18rem .55rem; border-radius: 2px; }
+.seasonal-badges span[data-status="active"] { background: #dbebe0; color: #203c32; }
+.seasonal-badges span[data-status="scheduled"] { background: #e6edf4; color: #2a445d; }
+.seasonal-badges span:is([data-status="expired"], [data-status="disabled"], [data-status="archived"]) { background: #ecebe5; color: #4b4a41; }
+.seasonal-offer .seasonal-actions { margin-top: .4rem; }
+.seasonal-offer .button, #seasonal-editor .button { min-height: 2.5rem; padding: .55rem .85rem; }
+.seasonal-manage { padding-inline: .4rem; font-size: .85rem; }
+.seasonal-manage .button { margin-inline-start: .4rem; }
+.seasonal-empty, .seasonal-success { padding: 1rem 1.2rem; background: #e3eee3; border-left: 3px solid #38634d; }
+.seasonal-success a, .seasonal-templates a { margin-inline-end: 1rem; text-decoration: underline; text-underline-offset: .2em; }
+.seasonal-templates { margin: 0 0 1rem; font-size: .9rem; }
+
+.seasonal-editor-layout { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(15rem, 1fr); align-items: start; gap: clamp(1.1rem, 3vw, 2.7rem); }
+.seasonal-editor-content { display: grid; gap: 1.15rem; min-width: 0; }
+.seasonal-section, .seasonal-summary, .seasonal-advanced { padding: clamp(1rem, 2.2vw, 1.8rem); background: var(--offer-surface); border: 1px solid var(--offer-line); border-radius: 3px; }
+.seasonal-section > h2, .seasonal-summary h2 { color: var(--offer-forest); font-size: clamp(1.4rem, 2.4vw, 2.15rem); margin: 0 0 .9rem; overflow-wrap: anywhere; }
+.seasonal-section > p { margin-bottom: 1rem; color: var(--offer-muted); }
+.seasonal-summary { position: sticky; top: 1.1rem; display: grid; gap: .7rem; }
+.seasonal-summary img { aspect-ratio: 1.75; }
+.seasonal-summary h2 { margin: 0; }
+.seasonal-summary p:empty, .seasonal-upload-status:empty { display: none; }
+.seasonal-summary-actions { display: grid; grid-template-columns: 1fr 1fr; gap: .65rem; }
+.seasonal-summary-actions .primary { grid-column: 1 / -1; }
+.seasonal-field-grid, .seasonal-product-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.seasonal-field-grid > label, .seasonal-variant > label, .seasonal-actions > label { margin: 0; }
+.seasonal-check { display: flex; align-items: center; gap: .7rem; min-height: 2.6rem; }
+.seasonal-check input { width: 1.15rem; height: 1.15rem; accent-color: var(--offer-forest); }
+.seasonal-input-title, .seasonal-product-heading h3 { font-weight: 700; margin-bottom: .35rem; }
+.seasonal-drop { display: grid; gap: .65rem; color: var(--offer-muted); background: var(--offer-ivory); border: 1px dashed #9c927d; border-radius: 3px; padding: 1rem; }
+.seasonal-drop.dragging { background: #e1ebdf; border-color: var(--offer-forest); }
+.seasonal-drop img { width: 100%; height: clamp(9rem, 20vw, 16rem); object-fit: cover; }
+.seasonal-photo.compact .seasonal-drop img { height: 8rem; }
+.seasonal-drop progress { width: 100%; accent-color: var(--offer-forest); }
+.seasonal-drop p { font-size: .88rem; }
+.seasonal-library { display: grid; grid-template-columns: repeat(auto-fill, minmax(4rem, 1fr)); gap: .55rem; margin-top: .7rem; }
+#seasonal-editor .seasonal-library .button { padding: .125rem; }
+.seasonal-library img { aspect-ratio: 1.2; }
+.seasonal-details { margin-top: .8rem; min-width: 0; }
+.seasonal-details > summary { color: var(--offer-forest); font-size: .9rem; cursor: pointer; }
+.seasonal-details[open] > summary { margin-bottom: .7rem; }
+.seasonal-language-tabs { display: flex; gap: .3rem; flex-wrap: wrap; margin-bottom: .85rem; border-bottom: 1px solid var(--offer-line); }
+#seasonal-editor .seasonal-language-tabs .button { border: 0; border-bottom: 2px solid transparent; }
+#seasonal-editor .seasonal-language-tabs .button[aria-selected="true"] { background: #e5ecdf; border-bottom-color: var(--offer-forest); }
+.seasonal-language-tabs [data-complete="true"]::after { content: "✓"; padding-inline-start: .4rem; color: #316448; }
+.seasonal-language-tabs [data-complete="false"]::after { content: "○"; padding-inline-start: .4rem; color: #865c31; }
+.seasonal-product-list { display: grid; gap: .85rem; }
+.seasonal-product-list:not(:empty) { margin-bottom: .9rem; }
+.seasonal-product { padding: .85rem; border: 1px solid var(--offer-line); border-radius: 3px; }
+.seasonal-product-heading h3 { margin-inline-end: auto; }
+.seasonal-product-body { margin-block: .75rem; }
+.seasonal-variant { display: grid; grid-template-columns: minmax(7rem, 12rem) minmax(0, 1fr); align-items: start; gap: .9rem; margin: .6rem 0; }
+.seasonal-fulfillment { display: grid; gap: .55rem; margin-block: .65rem; }
+.seasonal-fulfillment .seasonal-actions { align-items: end; }
+.seasonal-advanced { margin: 0; }
+.seasonal-advanced fieldset { margin-block: .85rem; border: 1px solid var(--offer-line); min-width: 0; }
+.seasonal-error { color: #873920 !important; background: #fbefe6; padding: .55rem .8rem; margin-block: .55rem; }
+#seasonal-editor :focus-visible, .seasonal-dashboard :focus-visible { outline: 3px solid #8e5c25; outline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .seasonal-editor-layout, .seasonal-filters { grid-template-columns: minmax(0, 1fr); }
+  .seasonal-summary { position: static; }
+  .seasonal-summary img { max-height: 14rem; }
+}
+@media (max-width: 550px) {
+  .seasonal-counts, .seasonal-field-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .seasonal-offer, .seasonal-product-body, .seasonal-variant { grid-template-columns: minmax(0, 1fr); }
+  .seasonal-thumb { aspect-ratio: 2.5; }
+  .seasonal-language-tabs { gap: .15rem; }
+}

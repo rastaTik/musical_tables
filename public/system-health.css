@@ -1,0 +1,26 @@
+.admin-header { background:#19382e; color:#f4f5f1; border-color:#19382e; }
+.admin-header .admin-toolbar,.admin-header .admin-nav { color:inherit; }
+.admin-header a,.admin-header .button.outline { color:inherit; }
+.admin-header .button.outline { border-color:#a9c2b5; }
+.admin-header :is(a,button):focus-visible { outline:2px solid #fff; outline-offset:3px; }
+.admin-header a[aria-current="page"] { text-decoration:underline; text-underline-offset:.28em; }
+.system-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr)); gap:1rem; }
+.system-card { padding:1rem 1.15rem; background:#fff; border:1px solid #dde3dc; border-radius:14px; color:#243b30; }
+.system-card h2 { display:flex; align-items:center; flex-wrap:wrap; gap:.6rem; font-size:1.1rem; margin:0 0 .65rem; color:#19382e; }
+.system-card dl { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,54%); gap:.36rem .8rem; margin:0; font-size:.85rem; }
+.system-card dt { overflow-wrap:anywhere; }
+.system-card dd { margin:0; text-align:right; overflow-wrap:anywhere; }
+.system-status { padding:.12rem .48rem; border-radius:20px; font-weight:600; font-size:.72rem; background:#edf0ed; }
+.system-status.healthy { background:#ddecdf; color:#214b31; }
+.system-status.degraded { background:#faeccb; color:#674000; }
+.system-status.unavailable, .system-status.failed { background:#f6dcda; color:#6b251f; }
+.system-feedback { margin-top:1rem; }
+.system-feedback ul { margin:.4rem 0; padding-inline-start:1.35rem; }
+.system-updated { font-size:.9rem; color:#54675c; }
+.system-filters { display:flex; align-items:end; flex-wrap:wrap; gap:.75rem; margin-bottom:1rem; }
+.system-filters label { display:grid; gap:.25rem; font-size:.83rem; }
+.system-filters input,.system-filters select { padding:.36rem; border:1px solid #d3ddd4; border-radius:7px; min-height:38px; }
+.system-table { overflow-x:auto; }
+.system-table table { width:100%; border-collapse:collapse; font-size:.83rem; }
+.system-table :is(td,th) { border-bottom:1px solid #e5eae3; text-align:left; padding:.65rem; vertical-align:top; }
+.system-table small { display:block; color:#56695c; }
